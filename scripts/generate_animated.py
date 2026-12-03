@@ -74,8 +74,8 @@ def typed(text, x, y, size, color, begin, dur, font=MONO, weight="400", ident="t
 # ---------------------------------------------------------------- topo
 def header():
     W, H = 1000, 330
-    roles = ["Software Developer", "Java  |  Python  |  React  |  Oracle", "Estudante de ADS na FIAP"]
-    cycle = 9  # segundos para mostrar os 3 subtítulos
+    roles = ["Software Developer", "Estagiário na TOTVS", "Java  |  Python  |  React  |  Oracle", "Estudante de ADS na FIAP"]
+    cycle = 12  # segundos para mostrar os 4 subtítulos
     role_svg = []
     for i, role in enumerate(roles):
         s, e = i / len(roles), (i + 1) / len(roles)
